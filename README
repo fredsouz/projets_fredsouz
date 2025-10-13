@@ -1,1 +1,13 @@
-Creation of project to test GitHub by generating Python code
+# Mon Projet Python
+
+Ce projet est un exemple de structure avec GitHub Actions pour automatiser les tests et le build.
+
+## Structure
+- `src/` : code source
+- `tests/` : tests unitaires
+- `.github/workflows/ci.yml` : pipeline CI/CD
+
+## Exécution
+```bash
+pip install -r requirements.txt
+python src/main.py
